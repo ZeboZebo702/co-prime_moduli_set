@@ -1,0 +1,8 @@
+Range: from 33 to 64
+
+The number of co-primes in the set is 11
+The dynamic range is 63 bits 
+
+The set of co-primes:
+    64    61    59    57    55    53    49    47    43    41
+    37
